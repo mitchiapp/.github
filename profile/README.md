@@ -13,7 +13,7 @@
 | [Workflow templates](https://github.com/mitchiapp/mitchi-workflows) | Import a workspace check or draft workflow into n8n or Make. |
 | [Mitchi Records](https://github.com/mitchiapp/mitchi-records) | Turn approved Notion pages, Airtable records and Asana tasks into linked drafts on your own server. |
 
-[Integration guides](https://mitchi.app/integrations) · [API reference](https://publisher.mitchi.app/v1/docs) · [OpenAPI](https://publisher.mitchi.app/v1/openapi.json)
+[Integration guides](https://mitchi.app/integrations) · [API reference](https://api.mitchi.app/v1/docs) · [OpenAPI](https://api.mitchi.app/v1/openapi.json)
 
 ## Try a read-only request
 
@@ -22,7 +22,7 @@ In a workspace you own, open [API & MCP](https://web.mitchi.app/account/connecti
 ```sh
 printf 'Authorization: Bearer %s\n' "$MITCHI_REST_KEY" | \
   curl -q --fail --silent --show-error --header @- \
-    'https://publisher.mitchi.app/v1/channels?limit=10'
+    'https://api.mitchi.app/v1/channels?limit=10'
 ```
 
 Grant **Manage drafts** when you want to save posts. Add **Publish posts** only when your workflow needs to schedule or publish.
